@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Discovery | Forticon</title>
+<meta name="description" content="Tell us about your project so Forticon can put together the right solution for you. Takes about 10 minutes.">
+<link rel="preconnect" href="https://api.hsforms.com">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <img class="site-header__logo" src="assets/img/forticon-logo-white.png" alt="Forticon">
+    <a class="site-header__phone" href="tel:5103283230">(510) 328-3230</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- INTRO PANEL -->
+  <section class="panel panel--intro is-active" data-panel="intro">
+    <div class="wrap panel__inner">
+      <p class="eyebrow">Project Discovery</p>
+      <h1>Let's learn about your project</h1>
+      <p class="lead">
+        Answer a few quick questions about your property and what you're looking for.
+        This helps us come back to you with a solution that actually fits &mdash;
+        instead of a generic bid.
+      </p>
+      <ul class="intro-meta">
+        <li><span class="intro-meta__icon">&#9201;</span> Takes about 10 minutes</li>
+        <li><span class="intro-meta__icon">&#9989;</span> Mostly multiple choice</li>
+        <li><span class="intro-meta__icon">&#128274;</span> Your information stays private</li>
+      </ul>
+      <button type="button" class="btn btn--primary btn--large" data-action="start">Start Questionnaire</button>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <form id="discovery-form" novalidate>
+
+    <div class="progress" data-progress>
+      <div class="progress__track">
+        <div class="progress__fill" data-progress-fill></div>
+      </div>
+      <ol class="progress__steps">
+        <li data-progress-step="1" class="is-active"><span>1</span>Contact Info</li>
+        <li data-progress-step="2"><span>2</span>About You</li>
+        <li data-progress-step="3"><span>3</span>Your Project</li>
+      </ol>
+    </div>
+
+    <!-- STEP 1: CONTACT INFO -->
+    <section class="panel" data-panel="1">
+      <div class="wrap panel__inner">
+        <h2>Contact Information</h2>
+        <p class="panel__subhead">So we know who we're talking to.</p>
+
+        <div class="field">
+          <label for="full_name">Full Name <span class="req">*</span></label>
+          <input type="text" id="full_name" name="full_name" required autocomplete="name">
+          <p class="field__error">Please enter your name.</p>
+        </div>
+
+        <div class="field">
+          <label for="company">Company / Property Management Firm <span class="req">*</span></label>
+          <input type="text" id="company" name="company" required autocomplete="organization">
+          <p class="field__error">Please enter your company name.</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+            <p class="field__error">Please enter a valid email address.</p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel">
+            <p class="field__error">Please enter a valid phone number.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STEP 2: ABOUT YOU -->
+    <section class="panel" data-panel="2">
+      <div class="wrap panel__inner">
+        <h2>About You &amp; Your Organization</h2>
+        <p class="panel__subhead">A little context that applies no matter the project.</p>
+
+        <fieldset class="field" data-required="true">
+          <legend>Your role <span class="req">*</span></legend>
+          <div class="choice-grid" data-choice-group="contact_role" data-type="single">
+            <label class="choice"><input type="radio" name="contact_role" value="property_manager" required><span>Property Manager</span></label>
+            <label class="choice"><input type="radio" name="contact_role" value="regional_property_manager"><span>Regional Property Manager</span></label>
+            <label class="choice"><input type="radio" name="contact_role" value="hoa_board_member"><span>HOA Board Member</span></label>
+            <label class="choice"><input type="radio" name="contact_role" value="owner"><span>Owner</span></label>
+            <label class="choice"><input type="radio" name="contact_role" value="facilities_director"><span>Facilities Director</span></label>
+            <label class="choice"><input type="radio" name="contact_role" value="other"><span>Other</span></label>
+          </div>
+          <p class="field__error">Please select your role.</p>
+        </fieldset>
+
+        <fieldset class="field" data-required="true">
+          <legend>How should we contact you? <span class="req">*</span></legend>
+          <div class="choice-grid" data-choice-group="preferred_contact_method" data-type="single">
+            <label class="choice"><input type="radio" name="preferred_contact_method" value="email" required><span>Email</span></label>
+            <label class="choice"><input type="radio" name="preferred_contact_method" value="phone"><span>Phone Call</span></label>
+            <label class="choice"><input type="radio" name="preferred_contact_method" value="text"><span>Text</span></label>
+            <label class="choice"><input type="radio" name="preferred_contact_method" value="in_person"><span>In Person</span></label>
+          </div>
+          <p class="field__error">Please select a contact preference.</p>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>What matters most when choosing a contractor? <span class="optional">Optional &middot; choose all that apply</span></legend>
+          <div class="choice-grid" data-choice-group="contractor_priorities" data-type="multi">
+            <label class="choice"><input type="checkbox" name="contractor_priorities" value="price"><span>Price</span></label>
+            <label class="choice"><input type="checkbox" name="contractor_priorities" value="quality"><span>Quality of work</span></label>
+            <label class="choice"><input type="checkbox" name="contractor_priorities" value="communication"><span>Communication</span></label>
+            <label class="choice"><input type="checkbox" name="contractor_priorities" value="minimizing_disruption"><span>Minimizing tenant disruption</span></label>
+            <label class="choice"><input type="checkbox" name="contractor_priorities" value="warranty_reliability"><span>Warranty / reliability</span></label>
+            <label class="choice"><input type="checkbox" name="contractor_priorities" value="speed"><span>Speed of completion</span></label>
+          </div>
+          <div class="field__expand">
+            <label for="contractor_priorities_other">Anything to add?</label>
+            <textarea id="contractor_priorities_other" name="contractor_priorities_other" rows="2"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Are you looking for a one-time project or a long-term maintenance partner? <span class="optional">Optional</span></legend>
+          <div class="choice-grid" data-choice-group="relationship_type" data-type="single">
+            <label class="choice"><input type="radio" name="relationship_type" value="one_time"><span>One-time project</span></label>
+            <label class="choice"><input type="radio" name="relationship_type" value="long_term_partnership"><span>Long-term partnership</span></label>
+            <label class="choice"><input type="radio" name="relationship_type" value="not_sure"><span>Not sure yet</span></label>
+          </div>
+        </fieldset>
+
+      </div>
+    </section>
+
+    <!-- STEP 3: ABOUT THIS PROJECT -->
+    <section class="panel" data-panel="3">
+      <div class="wrap panel__inner">
+        <h2>About This Project</h2>
+        <p class="panel__subhead">Tell us about the specific property and work.</p>
+
+        <div class="field">
+          <label for="property_address">Property Name &amp; Address <span class="req">*</span></label>
+          <input type="text" id="property_address" name="property_address" required placeholder="e.g. Bayview Commons, 123 Main St, Oakland, CA">
+          <p class="field__error">Please enter the property name and address.</p>
+        </div>
+
+        <fieldset class="field" data-required="true">
+          <legend>What type of work do you need? <span class="req">*</span> <span class="optional">Choose all that apply</span></legend>
+          <div class="choice-grid" data-choice-group="work_type_needed" data-type="multi" data-required-group="true">
+            <label class="choice"><input type="checkbox" name="work_type_needed" value="asphalt_paving"><span>Asphalt Paving</span></label>
+            <label class="choice"><input type="checkbox" name="work_type_needed" value="concrete"><span>Concrete</span></label>
+            <label class="choice"><input type="checkbox" name="work_type_needed" value="ada_improvements"><span>ADA Improvements</span></label>
+            <label class="choice"><input type="checkbox" name="work_type_needed" value="seal_coating"><span>Seal Coating</span></label>
+            <label class="choice"><input type="checkbox" name="work_type_needed" value="striping"><span>Striping</span></label>
+            <label class="choice"><input type="checkbox" name="work_type_needed" value="not_sure"><span>Not sure &mdash; need an assessment</span></label>
+          </div>
+          <p class="field__error">Please select at least one type of work.</p>
+        </fieldset>
+
+        <fieldset class="field" data-required="true">
+          <legend>Target timeline to make a decision <span class="req">*</span></legend>
+          <div class="choice-grid" data-choice-group="decision_timeline" data-type="single">
+            <label class="choice"><input type="radio" name="decision_timeline" value="asap_30_days" required><span>ASAP (within 30 days)</span></label>
+            <label class="choice"><input type="radio" name="decision_timeline" value="1_3_months"><span>1&ndash;3 months</span></label>
+            <label class="choice"><input type="radio" name="decision_timeline" value="3_6_months"><span>3&ndash;6 months</span></label>
+            <label class="choice"><input type="radio" name="decision_timeline" value="6_plus_months"><span>6+ months</span></label>
+            <label class="choice"><input type="radio" name="decision_timeline" value="just_exploring"><span>Just exploring</span></label>
+          </div>
+          <p class="field__error">Please select a timeline.</p>
+        </fieldset>
+
+        <fieldset class="field" data-required="true">
+          <legend>Who else is involved in the decision for this project? <span class="req">*</span></legend>
+          <div class="choice-grid" data-choice-group="decision_makers" data-type="single">
+            <label class="choice"><input type="radio" name="decision_makers" value="just_me" required><span>Just me</span></label>
+            <label class="choice"><input type="radio" name="decision_makers" value="my_team"><span>My team</span></label>
+            <label class="choice"><input type="radio" name="decision_makers" value="hoa_board_approval"><span>HOA / Board approval required</span></label>
+            <label class="choice"><input type="radio" name="decision_makers" value="owner_approval"><span>Property owner approval required</span></label>
+          </div>
+          <div class="field__expand">
+            <label for="decision_makers_other">Anything else about who's involved?</label>
+            <textarea id="decision_makers_other" name="decision_makers_other" rows="2"></textarea>
+          </div>
+          <p class="field__error">Please select an option.</p>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Has this property had this type of work done before? <span class="optional">Optional</span></legend>
+          <div class="choice-grid" data-choice-group="prior_work_history" data-type="single">
+            <label class="choice"><input type="radio" name="prior_work_history" value="yes_recently"><span>Yes, recently</span></label>
+            <label class="choice"><input type="radio" name="prior_work_history" value="yes_a_while_ago"><span>Yes, a while ago</span></label>
+            <label class="choice"><input type="radio" name="prior_work_history" value="no_first_time"><span>No, this is the first time</span></label>
+          </div>
+          <div class="field__expand">
+            <label for="prior_work_details">Tell us about that experience</label>
+            <textarea id="prior_work_details" name="prior_work_details" rows="2"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Are you collecting other bids for this project? <span class="optional">Optional</span></legend>
+          <div class="choice-grid" data-choice-group="other_bids" data-type="single">
+            <label class="choice"><input type="radio" name="other_bids" value="yes_have_some"><span>Yes, already have some</span></label>
+            <label class="choice"><input type="radio" name="other_bids" value="yes_planning_to"><span>Yes, planning to</span></label>
+            <label class="choice"><input type="radio" name="other_bids" value="no"><span>No, just you</span></label>
+            <label class="choice"><input type="radio" name="other_bids" value="not_sure"><span>Not sure</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Occupancy level of the property <span class="optional">Optional</span></legend>
+          <div class="choice-grid" data-choice-group="property_occupancy" data-type="single">
+            <label class="choice"><input type="radio" name="property_occupancy" value="fully_occupied"><span>Fully occupied</span></label>
+            <label class="choice"><input type="radio" name="property_occupancy" value="mostly_occupied"><span>Mostly occupied</span></label>
+            <label class="choice"><input type="radio" name="property_occupancy" value="under_renovation"><span>Under renovation</span></label>
+            <label class="choice"><input type="radio" name="property_occupancy" value="vacant_low_occupancy"><span>Vacant / low occupancy</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Biggest concerns for this project <span class="optional">Optional &middot; choose all that apply</span></legend>
+          <div class="choice-grid" data-choice-group="project_concerns" data-type="multi">
+            <label class="choice"><input type="checkbox" name="project_concerns" value="business_disruption"><span>Business / tenant disruption</span></label>
+            <label class="choice"><input type="checkbox" name="project_concerns" value="safety_traffic_control"><span>Safety &amp; traffic control</span></label>
+            <label class="choice"><input type="checkbox" name="project_concerns" value="budget"><span>Staying on budget</span></label>
+            <label class="choice"><input type="checkbox" name="project_concerns" value="timeline"><span>Timeline / scheduling</span></label>
+            <label class="choice"><input type="checkbox" name="project_concerns" value="long_term_durability"><span>Long-term durability</span></label>
+            <label class="choice"><input type="checkbox" name="project_concerns" value="ada_compliance"><span>ADA compliance</span></label>
+          </div>
+          <div class="field__expand">
+            <label for="project_concerns_other">Anything else on your mind?</label>
+            <textarea id="project_concerns_other" name="project_concerns_other" rows="2"></textarea>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="additional_notes">Anything else you'd like us to know? <span class="optional">Optional</span></label>
+          <textarea id="additional_notes" name="additional_notes" rows="3"></textarea>
+        </div>
+
+      </div>
+    </section>
+
+    <nav class="form-nav">
+      <div class="wrap form-nav__inner">
+        <button type="button" class="btn btn--ghost" data-action="back">Back</button>
+        <p class="form-nav__error" data-form-error></p>
+        <button type="button" class="btn btn--primary" data-action="next">Continue</button>
+        <button type="submit" class="btn btn--primary" data-action="submit">Submit</button>
+      </div>
+    </nav>
+
+  </form>
+
+  <!-- THANK YOU PANEL -->
+  <section class="panel panel--done" data-panel="done">
+    <div class="wrap panel__inner">
+      <div class="done-check">&#10003;</div>
+      <h1>Thank you!</h1>
+      <p class="lead">We've received your information and someone from Forticon will be in touch shortly.</p>
+      <a class="btn btn--primary btn--large" href="https://www.forticon.com">Back to Forticon.com</a>
+    </div>
+  </section>
+
+  <section class="panel panel--error" data-panel="submit-error">
+    <div class="wrap panel__inner">
+      <h1>Something went wrong</h1>
+      <p class="lead">We couldn't submit your answers. Please try again, or reach us directly at <a href="tel:5103283230">(510) 328-3230</a>.</p>
+      <button type="button" class="btn btn--primary btn--large" data-action="retry">Try Again</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Forticon &middot; 1300 Clay Street, Suite 600, Oakland, CA 94612 &middot; (510) 328-3230</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
